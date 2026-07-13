@@ -1,1 +1,1 @@
-This repository is for basic html repetition and lists and links.
+This repository is for basic html and css for repetition and lists and links.
