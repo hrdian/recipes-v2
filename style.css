@@ -1,0 +1,31 @@
+p, ul, ol {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+li {
+    margin-bottom: 10px;
+}
+body {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.recipe-list {
+    list-style-type: none;
+}
+.recipe-item {
+    padding: 1px;
+}
+img {
+    display: block;
+    margin: 8px auto;
+    border: thick double black;
+    border-radius: 10%;
+}
+
+.home-button {
+    background: red;
+    border: solid black;
+    color: white;
+    text-decoration:none;
+    padding: 5px;
+}
