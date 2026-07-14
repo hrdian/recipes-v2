@@ -10,7 +10,6 @@ li {
 }
 
 body {
-    max-width: 800px;
     margin: 0 auto;
 }
 
@@ -22,11 +21,12 @@ body {
     padding: 1px;
 }
 
-img {
+.food-image {
     display: block;
     margin: 8px auto;
     border: thick double black;
     border-radius: 10%;
+    width: 500px;
 }
 
 .home-button {
